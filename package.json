@@ -1,0 +1,1 @@
+{"name": "roman-cli", "version": "0.1.0", "description": "CLI for roman numerals", "bin": {"roman": "./roman.js"}, "main": "roman.js", "scripts": {"start": "node roman.js"}, "keywords": ["roman", "numerals", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
